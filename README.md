@@ -20,7 +20,7 @@
 
 ## What It Does
 
-- Parse iptables-save and nft list ruleset formats into a unified rule model
+- Parse iptables-save and nft list ruleset formats into a unified rule model     
 - Detect shadowed rules, contradictions, duplicates, and redundant entries
 - Suggest optimizations: port merging, rule reordering, missing rate limits, missing conntrack
 - Generate hardened rulesets with default-deny, anti-spoofing, ICMP rate limiting, and connection tracking
