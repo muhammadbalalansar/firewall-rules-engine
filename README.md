@@ -65,7 +65,7 @@ fwrule analyze /etc/iptables.rules
 fwrule load testdata/iptables_basic.rules
 
 fwrule analyze testdata/iptables_conflicts.rules
-
+      
 fwrule harden -s ssh,http,https,dns -f nftables
 
 fwrule export testdata/iptables_basic.rules -f nftables
